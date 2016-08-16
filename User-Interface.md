@@ -1,0 +1,1 @@
+The standard user interface for most variations of Battleship involve a set of two grids; one is owned by the first player, while the other is owned by the second player.
