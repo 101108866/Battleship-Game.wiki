@@ -1,1 +1,1 @@
-[[images\mock-up-menu.png]]
+[[!images/mock-up-menu.png]]
