@@ -9,7 +9,7 @@ Robert Harmer(101108866), Michael Nader(100596350), Jamie Palermo(100997775), Mi
 ### Basic Rules:
 At the start of the game the players places their ships on the grid either horizontally or vertically. then take turns to pick a co-ordinate to “bombard”. The players both take note of whether the bombardment was a hit or miss by placing a marker on the coordinate, white for miss, red for hit. When a ship receives hits on every co-ordinate it occupies it is sunk. When all of a player’s ships are sunk they lose.
 ## Game Screens and Flow:
-![](resources/images/mock-up-menu.png)
+[[(resources/images/mock-up-menu.png)]]
 ## User Interface:
 The standard user interface for most variations of Battleship involve a set of two grids; one is owned by the first player, while the other is owned by the second player. Our game will follow this tradition.
 
