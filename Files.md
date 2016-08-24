@@ -1,3 +1,35 @@
+##bin/
+Contains debug version of program.*
+
+##lib/
+Contains SwinGame files.*
+
+##Resources/
+
+###Images/
+Contains image files used by battleship game:
+* deploy.jpg
+* deploy_button_hl.png
+* deploy_dir_button_horiz.png
+* deploy_dir_button_vert.png
+* deploy_play_button.png
+* deploy_randomize_button.png
+* discover.jpg
+* explosion.png
+* fdFile.png (!)
+* fdFolder.png (!)
+* 
+* 
+* 
+* 
+* 
+
+
+###Sounds/
+
+###highscores.txt
+Contains the record of high scores.
+
 ##src/
 
 ###GameController.vb
