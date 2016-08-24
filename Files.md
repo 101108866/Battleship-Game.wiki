@@ -38,7 +38,7 @@ Contains image files used by battleship game:
 * ship_deploy_vert_5.png
 * splash.png
 * SplashBack.png
-* Swinburne.jpg
+* Swinburne.jpg (!)
 * SwinGameAni.jpg
 * SwinGameAni.png (!)
 
